@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Shipping-Admin-Dashboard/Shipping-Admin-Dashboard.vcxproj" />
+  <Project Path="Shipping-Admin-Dashboard/Shipping-Admin-Dashboard.vcxproj" Id="9fcd1f73-7a90-4a43-915b-03f3c518a814" />
 </Solution>
