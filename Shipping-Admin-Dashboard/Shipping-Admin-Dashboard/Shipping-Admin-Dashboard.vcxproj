@@ -139,7 +139,16 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="Dashboard.cpp" />
+    <ClCompile Include="Shipment.cpp" />
     <ClCompile Include="Shipping-Admin-Dashboard.cpp" />
+    <ClCompile Include="User.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Dashboard.h" />
+    <ClInclude Include="Helper.h" />
+    <ClInclude Include="Shipment.h" />
+    <ClInclude Include="User.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
